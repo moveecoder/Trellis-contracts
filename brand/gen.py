@@ -5,6 +5,8 @@ from fontTools.pens.transformPen import TransformPen
 from fontTools.misc.transform import Transform
 from PIL import Image, ImageDraw, ImageFont
 
+import utils.transport
+import utils.session
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
 PNG = os.path.join(OUT, 'png')
 FONT = '/usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf'
